@@ -35,6 +35,15 @@ feedkit    ───→  markgrab   ───→  embgrep    ───→  diffg
 
 **Total: 959 tests across 10 packages**
 
+## Showcase
+
+End-to-end examples showing how QuartzUnit packages chain together:
+
+| Project | Pipeline | What it does |
+|---------|----------|-------------|
+| [newswatch](https://github.com/QuartzUnit/newswatch) | feedkit → markgrab → embgrep → diffgrab | RSS news monitoring with semantic search and change tracking |
+| [watchdeck](https://github.com/QuartzUnit/watchdeck) | diffgrab → markgrab → snapgrab → guard trio | Web page monitoring with visual diffs and safety guards |
+
 ## Design Principles
 
 - **Local-first** — No API keys, no cloud. Runs on CPU or your own GPU.
