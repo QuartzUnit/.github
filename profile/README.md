@@ -28,7 +28,7 @@ feedkit    ───→  markgrab   ───→  embgrep    ───→  diffg
 | [docpick](https://github.com/QuartzUnit/docpick) | Schema-driven document OCR → structured JSON | [![PyPI](https://img.shields.io/pypi/v/docpick)](https://pypi.org/project/docpick/) | 217 |
 | [feedkit](https://github.com/QuartzUnit/feedkit) | RSS/Atom collection with 444 curated feeds | [![PyPI](https://img.shields.io/pypi/v/feedkit)](https://pypi.org/project/feedkit/) | 34 |
 | [browsegrab](https://github.com/QuartzUnit/browsegrab) | Token-efficient browser agent for local LLMs | [![PyPI](https://img.shields.io/pypi/v/browsegrab)](https://pypi.org/project/browsegrab/) | 200 |
-| [snapgrab](https://github.com/QuartzUnit/snapgrab) | URL → screenshot + metadata, Claude Vision optimized | [![PyPI](https://img.shields.io/pypi/v/snapgrab)](https://pypi.org/project/snapgrab/) | 29 |
+| [snapgrab](https://github.com/QuartzUnit/snapgrab) | URL → screenshot + metadata, VLM vision-model optimized | [![PyPI](https://img.shields.io/pypi/v/snapgrab)](https://pypi.org/project/snapgrab/) | 29 |
 | [diffgrab](https://github.com/QuartzUnit/diffgrab) | Web page change tracking with structured diffs | [![PyPI](https://img.shields.io/pypi/v/diffgrab)](https://pypi.org/project/diffgrab/) | 89 |
 | [embgrep](https://github.com/QuartzUnit/embgrep) | Local semantic search — embedding-powered grep | [![PyPI](https://img.shields.io/pypi/v/embgrep)](https://pypi.org/project/embgrep/) | 74 |
 | [llm-degen-guard](https://github.com/QuartzUnit/llm-degen-guard) | LLM output degeneration detector (4-signal scoring) | [![PyPI](https://img.shields.io/pypi/v/llm-degen-guard)](https://pypi.org/project/llm-degen-guard/) | 55 |
