@@ -1,5 +1,7 @@
 # QuartzUnit
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/QuartzUnit/.github/blob/main/LICENSE)
+
 **LLM-native tools for data collection, extraction, and agent safety.**
 
 We build lightweight, composable Python libraries designed for AI agents and local LLMs. Every tool ships with a CLI, Python API, and MCP server — no cloud dependencies required.
@@ -50,3 +52,7 @@ End-to-end examples showing how QuartzUnit packages chain together:
 - **Composable** — Each tool does one thing well. Chain them via Python or MCP.
 - **MCP native** — Every package includes an MCP server for LLM agent integration.
 - **Zero/minimal deps** — Guard libraries have zero dependencies. Extraction tools use only essential libs.
+
+## License
+
+All QuartzUnit repositories are licensed under [MITNC-1.0](https://github.com/QuartzUnit/.github/blob/main/LICENSE) (MIT + No Claude).
